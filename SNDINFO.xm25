@@ -1,0 +1,8 @@
+weapons/xm25cdte/fire			"Sounds/XM25/XM25Shot.ogg"
+$volume weapons/xm25cdte/fire 0.77
+
+weapons/xm25cdte/boltback		"Sounds/XM25/XM25BoltBack.ogg"
+weapons/xm25cdte/boltfwd		"Sounds/XM25/XM25BoltFwd.ogg"
+
+$alias weapons/xm25cdte/unload		weapons/rifleunload
+$alias weapons/xm25cdte/load		weapons/rifleclick
